@@ -1,1 +1,609 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vistoria Castro - Serviços de vistoria veicular em Fortaleza, Ceará.">
+<title>Vistoria Castro | Vistoria Veicular</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+ --navy:#10243a;
+ --blue:#1264a3;
+ --orange:#f39a27;
+ --light:#f4f7fa;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+ font-family:'Inter',sans-serif;
+ color:#263445;
+}
+
+.navbar {
+ background:#fff;
+ box-shadow:0 2px 18px rgba(16,36,58,.08);
+}
+
+.navbar-brand {
+ color:var(--navy);
+ font-weight:800;
+}
+
+.brand-mark {
+ width:42px;
+ height:42px;
+ border-radius:12px;
+ background:var(--blue);
+ color:white;
+ display:grid;
+ place-items:center;
+ font-weight:800;
+}
+
+.btn-main {
+ background:var(--orange);
+ border:0;
+ color:#172638;
+ font-weight:800;
+ padding:13px 22px;
+ border-radius:9px;
+}
+
+.btn-main:hover {
+ background:#e68b17;
+ color:#172638;
+}
+
+.hero {
+ background:
+ linear-gradient(90deg,rgba(9,27,46,.93),rgba(9,27,46,.55)),
+ url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=2000&q=85')
+ center/cover;
+ color:white;
+ padding:115px 0;
+}
+
+.hero h1 {
+ font-weight:800;
+ letter-spacing:-1.8px;
+ line-height:1.1;
+ max-width:750px;
+}
+
+.hero p {
+ color:#e2eaf1;
+ max-width:620px;
+ font-size:1.1rem;
+ line-height:1.8;
+}
+
+.eyebrow {
+ color:var(--orange);
+ font-weight:800;
+ text-transform:uppercase;
+ letter-spacing:1.5px;
+ font-size:.8rem;
+}
+
+.section-pad { padding:80px 0; }
+
+.section-title {
+ color:var(--navy);
+ font-weight:800;
+ letter-spacing:-.8px;
+}
+
+.soft-bg { background:var(--light); }
+
+.service-card {
+ border:1px solid #e8edf2;
+ border-radius:16px;
+ background:white;
+ height:100%;
+ box-shadow:0 8px 28px rgba(16,36,58,.05);
+ overflow:hidden;
+ transition:.3s;
+}
+
+.service-card:hover {
+ transform:translateY(-5px);
+}
+
+.service-img {
+ width:100%;
+ height:210px;
+ object-fit:cover;
+}
+
+.icon-box {
+ width:52px;
+ height:52px;
+ border-radius:14px;
+ background:#eaf3fb;
+ display:grid;
+ place-items:center;
+ font-size:25px;
+}
+
+.step-number {
+ width:40px;
+ height:40px;
+ border-radius:50%;
+ background:var(--blue);
+ color:white;
+ display:grid;
+ place-items:center;
+ font-weight:800;
+ flex-shrink:0;
+}
+
+.cta-band {
+ background:var(--navy);
+ color:white;
+ border-radius:22px;
+ padding:45px;
+}
+
+footer {
+ background:#0b1b2b;
+ color:#d4dee8;
+}
+
+footer h5 {
+ color:white;
+ font-weight:800;
+}
+
+footer a {
+ color:#d4dee8;
+ text-decoration:none;
+}
+
+footer a:hover { color:var(--orange); }
+
+.whatsapp-float {
+ position:fixed;
+ right:22px;
+ bottom:22px;
+ z-index:1000;
+ width:60px;
+ height:60px;
+ border-radius:50%;
+ background:#25d366;
+ color:white;
+ display:grid;
+ place-items:center;
+ font-size:30px;
+ text-decoration:none;
+ box-shadow:0 8px 24px rgba(0,0,0,.22);
+}
+
+.whatsapp-float:hover {
+ color:white;
+ background:#1fbd5b;
+}
+
+#privacidade {
+ scroll-margin-top:90px;
+}
+
+@media(max-width:767px) {
+ .hero { padding:85px 0; }
+ .hero h1 { font-size:2.5rem; }
+ .section-pad { padding:60px 0; }
+ .cta-band { padding:28px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav class="navbar navbar-expand-lg sticky-top">
+<div class="container py-2">
+
+<a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+<span class="brand-mark">VC</span>
+Vistoria Castro
+</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+<li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+<li class="nav-item"><a class="nav-link" href="#como-funciona">Como funciona</a></li>
+<li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+<li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+<li class="nav-item">
+<a class="btn btn-main" href="https://wa.me/5585992610606" target="_blank">
+Fale pelo WhatsApp
+</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- BANNER PRINCIPAL -->
+<header class="hero" id="inicio">
+<div class="container">
+
+<div class="eyebrow mb-3">Cuidado e confiança em cada avaliação</div>
+
+<h1 class="display-3 mb-4">
+Mais segurança e tranquilidade para o seu veículo.
+</h1>
+
+<p class="mb-4">
+A Vistoria Castro oferece atendimento em vistoria veicular com orientação clara e atenção aos detalhes. Conte com um atendimento preparado para ajudar você a entender as condições e a identificação do veículo.
+</p>
+
+<a class="btn btn-main btn-lg" href="https://wa.me/5585992610606?text=Olá!%20Gostaria%20de%20informações%20sobre%20vistoria%20veicular." target="_blank">
+Solicitar atendimento
+</a>
+
+<a class="btn btn-outline-light btn-lg ms-2" href="#servicos">
+Conheça os serviços
+</a>
+
+</div>
+</header>
+
+<!-- DIFERENCIAIS -->
+<section class="py-4">
+<div class="container">
+<div class="row text-center g-3">
+
+<div class="col-md-4">
+<div class="p-3">
+<h5 class="fw-bold">Atendimento transparente</h5>
+<p class="text-secondary mb-0">Informações explicadas com clareza.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="p-3">
+<h5 class="fw-bold">Atenção aos detalhes</h5>
+<p class="text-secondary mb-0">Verificações conforme o serviço contratado.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="p-3">
+<h5 class="fw-bold">Fortaleza - CE</h5>
+<p class="text-secondary mb-0">Atendimento e orientação ao cliente.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="section-pad soft-bg" id="servicos">
+<div class="container">
+
+<div class="text-center mb-5">
+<div class="eyebrow mb-2">Nossos serviços</div>
+<h2 class="section-title display-6">Vistoria veicular com informação em cada etapa</h2>
+<p class="text-secondary mt-3">
+A vistoria ajuda a verificar aspectos de identificação, características e condições aparentes do veículo. O escopo depende da modalidade solicitada e das exigências aplicáveis.
+</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-4">
+<div class="service-card">
+<img class="service-img" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80" alt="Automóvel">
+<div class="p-4">
+<div class="icon-box mb-3">🔎</div>
+<h3 class="h5 fw-bold">Vistoria de identificação</h3>
+<p class="text-secondary">
+Conferência de elementos identificadores do veículo, como numeração de chassi e motor, etiquetas e outros itens previstos para a modalidade.
+</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="service-card">
+<img class="service-img" src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=80" alt="Inspeção veicular">
+<div class="p-4">
+<div class="icon-box mb-3">🧰</div>
+<h3 class="h5 fw-bold">Avaliação de itens visuais</h3>
+<p class="text-secondary">
+Observação de características externas e itens aparentes, de acordo com o tipo de vistoria e os critérios técnicos aplicáveis.
+</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="service-card">
+<img class="service-img" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80" alt="Veículo">
+<div class="p-4">
+<div class="icon-box mb-3">📋</div>
+<h3 class="h5 fw-bold">Orientação para transferência</h3>
+<p class="text-secondary">
+Orientação sobre etapas e documentos normalmente relacionados à vistoria para transferência. Consulte os requisitos do seu caso.
+</p>
+</div>
+</div>
+</div>
+
+</div>
+
+<p class="small text-secondary text-center mt-4">
+A disponibilidade de cada modalidade deve ser confirmada diretamente com a Vistoria Castro. A vistoria não substitui avaliação mecânica completa nem garante ausência de problemas ocultos.
+</p>
+
+</div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="section-pad" id="como-funciona">
+<div class="container">
+<div class="row align-items-center g-5">
+
+<div class="col-lg-6">
+<div class="eyebrow mb-2">Simples e direto</div>
+<h2 class="section-title display-6 mb-4">Como funciona o atendimento?</h2>
+
+<div class="d-flex gap-3 mb-4">
+<span class="step-number">1</span>
+<div>
+<h5 class="fw-bold">Entre em contato</h5>
+<p class="text-secondary">Envie uma mensagem pelo WhatsApp e informe o serviço que deseja realizar.</p>
+</div>
+</div>
+
+<div class="d-flex gap-3 mb-4">
+<span class="step-number">2</span>
+<div>
+<h5 class="fw-bold">Confirme os detalhes</h5>
+<p class="text-secondary">Nossa equipe orientará sobre disponibilidade, documentos necessários, valores e possíveis agendamentos.</p>
+</div>
+</div>
+
+<div class="d-flex gap-3">
+<span class="step-number">3</span>
+<div>
+<h5 class="fw-bold">Realize a vistoria</h5>
+<p class="text-secondary">Compareça conforme as orientações recebidas para a realização do procedimento contratado.</p>
+</div>
+</div>
+</div>
+
+<div class="col-lg-6">
+<img class="img-fluid rounded-4 shadow"
+src="https://images.unsplash.com/photo-1600661653561-629509216228?auto=format&fit=crop&w=1200&q=85"
+alt="Inspeção de automóvel">
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SOBRE -->
+<section class="section-pad soft-bg" id="sobre">
+<div class="container">
+<div class="row align-items-center g-5">
+
+<div class="col-lg-5">
+<img class="img-fluid rounded-4 shadow"
+src="https://images.unsplash.com/photo-1613214150384-9b1b0c7a1b4b?auto=format&fit=crop&w=1000&q=85"
+alt="Detalhe de veículo">
+</div>
+
+<div class="col-lg-7">
+<div class="eyebrow mb-2">Vistoria Castro</div>
+<h2 class="section-title display-6 mb-3">
+Compromisso com clareza e atendimento responsável
+</h2>
+
+<p class="text-secondary">
+Sabemos que a vistoria veicular pode gerar dúvidas, especialmente durante a compra, venda ou transferência de um automóvel. Por isso, buscamos oferecer um atendimento objetivo, respeitoso e com explicações acessíveis sobre o procedimento.
+</p>
+
+<p class="text-secondary">
+Entre em contato para confirmar qual modalidade atende à sua necessidade, os documentos exigidos e as condições de atendimento.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTATO -->
+<section class="section-pad" id="contato">
+<div class="container">
+<div class="cta-band">
+<div class="row align-items-center g-4">
+
+<div class="col-lg-8">
+<div class="eyebrow mb-2">Fale com nossa equipe</div>
+<h2 class="display-6 fw-bold">Precisa de uma vistoria veicular?</h2>
+<p class="text-white-50 mb-0">
+Entre em contato para tirar dúvidas e consultar disponibilidade em Fortaleza.
+</p>
+</div>
+
+<div class="col-lg-4 text-lg-end">
+<a class="btn btn-main btn-lg"
+href="https://wa.me/5585992610606?text=Olá!%20Gostaria%20de%20falar%20com%20a%20Vistoria%20Castro."
+target="_blank">
+Conversar no WhatsApp
+</a>
+</div>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- RODAPÉ -->
+<footer class="pt-5 pb-3">
+<div class="container">
+
+<div class="row g-4 pb-4">
+
+<div class="col-lg-4">
+<h5>Vistoria Castro</h5>
+<p class="text-white-50">
+Serviços e orientação em vistoria veicular em Fortaleza - Ceará. Entre em contato para saber mais.
+</p>
+<a href="#privacidade">Política de Privacidade</a>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<h5>Informações de Registro</h5>
+
+<p><strong>CNPJ:</strong><br>
+60.508.501/0001-05 - 60508501000105</p>
+
+<p><strong>Razão Social:</strong><br>
+60.508.501 Jose de Sousa Castro</p>
+
+<h5 class="mt-4">Contatos</h5>
+
+<p><strong>E-mail:</strong><br>
+<a href="mailto:eurivaniasousa@hotmail.com">
+eurivaniasousa@hotmail.com (Enviar E-mail)
+</a>
+</p>
+
+<p><strong>Telefone:</strong><br>
+<a href="tel:+5585992610606">(85) 99261-0606 (Ligar)</a>
+</p>
+
+<p><strong>WhatsApp:</strong><br>
+<a href="https://wa.me/5585992610606" target="_blank">
+(85) 99261-0606 (WhatsApp)
+</a>
+</p>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<h5>Localização</h5>
+
+<p>
+<strong>Logradouro:</strong><br>
+Rua Angela Diniz, 950
+</p>
+
+<p><strong>Bairro:</strong><br>
+Conjunto Palmeiras
+</p>
+
+<p><strong>CEP:</strong><br>
+60870-230
+</p>
+
+<p><strong>Município:</strong><br>
+Fortaleza
+</p>
+
+<p><strong>Estado:</strong><br>
+Ceará
+</p>
+</div>
+
+</div>
+
+<hr style="border-color:rgba(255,255,255,.2)">
+
+<div class="d-flex flex-column flex-md-row justify-content-between small text-white-50">
+<span>© <span id="year"></span> Vistoria Castro. Todos os direitos reservados.</span>
+<a href="#privacidade">Política de Privacidade</a>
+</div>
+
+</div>
+</footer>
+
+<!-- POLÍTICA DE PRIVACIDADE -->
+<section class="section-pad soft-bg" id="privacidade">
+<div class="container">
+<div class="bg-white rounded-4 shadow-sm p-4 p-md-5">
+
+<h2 class="section-title mb-3">Política de Privacidade</h2>
+<p class="text-secondary">Última atualização: dezembro de 2026</p>
+
+<p>
+A Vistoria Castro respeita a privacidade dos visitantes deste site e busca tratar os dados pessoais de forma transparente e responsável, em conformidade com a legislação aplicável, incluindo a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 - LGPD).
+</p>
+
+<h5 class="fw-bold mt-4">1. Dados que podem ser recebidos</h5>
+<p>
+Quando você entra em contato por telefone, e-mail ou WhatsApp, poderemos receber dados que você decidir informar, como nome, telefone, e-mail, dados básicos do veículo e informações necessárias para responder à sua solicitação.
+</p>
+
+<h5 class="fw-bold mt-4">2. Finalidade do uso</h5>
+<p>
+As informações poderão ser utilizadas para responder dúvidas, prestar atendimento, fornecer informações sobre serviços, organizar agendamentos e cumprir obrigações legais ou regulatórias aplicáveis.
+</p>
+
+<h5 class="fw-bold mt-4">3. Compartilhamento</h5>
+<p>
+Não comercializamos dados pessoais. Informações poderão ser compartilhadas quando necessário para operar os canais de comunicação utilizados, cumprir obrigação legal ou atender solicitação válida de autoridade competente.
+</p>
+
+<h5 class="fw-bold mt-4">4. Cookies e serviços de terceiros</h5>
+<p>
+Este site utiliza recursos externos para carregar a biblioteca Bootstrap e fontes. Esses provedores podem receber informações técnicas do navegador. Os botões de WhatsApp, telefone e e-mail direcionam o visitante a serviços externos, sujeitos às políticas próprias desses serviços.
+</p>
+
+<h5 class="fw-bold mt-4">5. Segurança e retenção</h5>
+<p>
+Adotamos cuidados razoáveis para proteger as informações recebidas. Os dados são mantidos pelo período necessário às finalidades do atendimento ou para cumprimento de obrigações legais.
+</p>
+
+<h5 class="fw-bold mt-4">6. Seus direitos</h5>
+<p>
+Nos termos da LGPD, você pode solicitar informações sobre o tratamento de seus dados, correção, anonimização, bloqueio ou eliminação, quando aplicável, além de exercer os demais direitos previstos em lei.
+</p>
+
+<h5 class="fw-bold mt-4">7. Contato</h5>
+<p>
+Para dúvidas ou solicitações relacionadas à privacidade, entre em contato pelo e-mail
+<a href="mailto:eurivaniasousa@hotmail.com">eurivaniasousa@hotmail.com</a>
+ou pelo telefone/WhatsApp
+<a href="https://wa.me/5585992610606">(85) 99261-0606</a>.
+</p>
+
+<p class="small text-secondary mt-4">
+Esta política deve ser revisada para refletir exatamente as ferramentas, cookies e práticas de tratamento de dados efetivamente utilizados pela empresa.
+</p>
+
+</div>
+</div>
+</section>
+
+<!-- BOTÃO FLUTUANTE WHATSAPP -->
+<a class="whatsapp-float"
+href="https://wa.me/5585992610606?text=Olá!%20Gostaria%20de%20informações%20sobre%20vistoria%20veicular."
+target="_blank"
+rel="noopener"
+aria-label="Fale pelo WhatsApp"
+title="Fale pelo WhatsApp">
+☏
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
+
